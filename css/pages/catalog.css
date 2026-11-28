@@ -1,0 +1,236 @@
+.catalog {
+  padding-block: 24px 56px;
+  min-height: 65vh;
+}
+
+.catalog-path {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.catalog-path a:hover {
+  color: var(--accent);
+}
+
+.catalog-heading,
+.catalog-heading > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.catalog-heading {
+  align-items: center;
+  justify-content: space-between;
+  margin-block: 20px 26px;
+}
+
+.catalog-heading h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+}
+
+#product-count {
+  color: var(--muted);
+}
+
+.catalog-layout {
+  display: grid;
+  grid-template-columns: minmax(180px, 220px) minmax(0, 1fr);
+  gap: clamp(18px, 4vw, 58px);
+}
+
+.catalog-filters,
+.catalog-filter-fields {
+  display: grid;
+  align-content: start;
+  gap: 15px;
+  font-size: .875rem;
+}
+
+.filter-disclosure {
+  display: none;
+}
+
+.catalog-filters h2 {
+  font-size: 1.125rem;
+}
+
+.catalog-filters label,
+.catalog-filters .filter-field {
+  display: grid;
+  gap: 5px;
+}
+
+.catalog-filters fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.catalog-price {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.catalog input[type="number"] {
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 9px;
+  min-width: 0;
+  min-height: 40px;
+  color: var(--ink);
+  font: inherit;
+}
+
+.catalog-filters .catalog-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.catalog-check input {
+  accent-color: var(--accent);
+}
+
+.catalog-filters .text-button {
+  justify-self: start;
+}
+
+.catalog .product-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 960px) {
+  .catalog .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .catalog-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .catalog-filters {
+    gap: 0;
+    border-block: 1px solid var(--line);
+  }
+
+  .catalog-filters-heading {
+    display: none;
+  }
+
+  .filter-disclosure {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 44px;
+    padding-inline: 4px;
+    font-weight: 700;
+  }
+
+  .filter-disclosure .icon {
+    color: var(--accent);
+  }
+
+  .filter-disclosure[aria-expanded="true"] .icon {
+    transform: rotate(180deg);
+  }
+
+  .filter-disclosure[aria-expanded="false"] + .catalog-filter-fields {
+    display: none;
+  }
+
+  .catalog-filter-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-bottom: 14px;
+    gap: 12px;
+  }
+}
+
+.catalog .product-title {
+  font-size: .9375rem;
+  font-weight: 700;
+}
+
+.catalog-add {
+  margin-top: 14px;
+  width: 100%;
+}
+
+
+.catalog-heading .filter-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-select {
+  position: relative;
+  min-width: 0;
+}
+
+.filter-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 11px;
+  background: #fff9f9;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-align: left;
+  color: var(--ink);
+}
+
+.filter-trigger:is(:hover, [aria-expanded="true"]) {
+  border-color: var(--accent);
+}
+
+.filter-trigger .icon {
+  color: var(--accent);
+  flex: 0 0 auto;
+}
+
+.filter-panel {
+  position: absolute;
+  z-index: 10;
+  inset: calc(100% + 4px) 0 auto;
+  max-height: 220px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 8px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.filter-panel button {
+  width: 100%;
+  padding: 8px 9px;
+  border-radius: 5px;
+  text-align: left;
+  font-size: .875rem;
+}
+
+.filter-panel button:is(:hover, :focus-visible, [aria-selected="true"]) {
+  background: #fff1f2;
+  color: var(--accent);
+}
+
+.filter-panel button:focus-visible {
+  outline-offset: -2px;
+}

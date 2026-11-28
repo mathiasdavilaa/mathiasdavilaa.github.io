@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ce171e">
+  <meta name="description" content="Protótipo local do catálogo unificado GZT, Grazziotin e Tottal. Moda e casa em um só lugar.">
+  <title>Carrinho | GZT Store</title>
+  <link rel="icon" href="assets/logo-gzt-small.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/pages/cart.css">
+  <script src="js/data/stores.js" defer></script>
+  <script src="js/data/products.js" defer></script>
+  <script src="js/core/state.js" defer></script>
+  <script src="js/components/icons.js" defer></script>
+  <script src="js/components/feedback.js" defer></script>
+  <script src="js/components/header.js" defer></script>
+  <script src="js/components/footer.js" defer></script>
+  <script src="js/components/cart.js" defer></script>
+</head>
+<body data-page="cart">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="conteudo" class="container cart-page">
+    <nav class="cart-path" aria-label="Localização"><a href="/">Início</a><span aria-hidden="true">/</span><span aria-current="page">Carrinho</span></nav>
+    <header class="cart-page-heading">
+      <h1 id="cart-title" tabindex="-1">Meu carrinho <span id="cart-title-count" aria-live="polite">(0)</span></h1>
+      <p id="cart-account"></p>
+    </header>
+    <div class="cart-page-grid">
+      <section id="cart-items" aria-label="Itens do carrinho"></section>
+      <aside class="cart-summary" id="cart-summary" aria-labelledby="cart-summary-title" hidden>
+        <h2 id="cart-summary-title">Resumo</h2>
+        <div><span>Subtotal dos produtos</span><strong id="cart-total" aria-live="polite"></strong></div>
+        <p>Os valores são de referência. Frete e pagamento ficam fora do protótipo.</p>
+        <a class="button button-dark" href="/">Continuar comprando</a>
+      </aside>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="overlay-root"></div>
+  <noscript><div class="noscript-message">Ative o JavaScript para acessar o carrinho.</div></noscript>
+</body>
+</html>

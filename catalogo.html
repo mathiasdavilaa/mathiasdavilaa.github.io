@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ce171e">
+  <meta name="description" content="Protótipo local do catálogo unificado GZT, Grazziotin e Tottal. Moda e casa em um só lugar.">
+  <title>Catálogo | GZT Store</title>
+  <link rel="icon" href="assets/logo-gzt-small.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/pages/catalog.css">
+  <script src="js/data/stores.js" defer></script>
+  <script src="js/data/products.js" defer></script>
+  <script src="js/core/state.js" defer></script>
+  <script src="js/components/icons.js" defer></script>
+  <script src="js/components/feedback.js" defer></script>
+  <script src="js/components/header.js" defer></script>
+  <script src="js/components/footer.js" defer></script>
+  <script src="js/components/product-card.js" defer></script>
+  <script src="js/components/cart.js" defer></script>
+  <script src="js/pages/home.js" defer></script>
+</head>
+<body data-page="catalog">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="conteudo" class="catalog container">
+    <nav class="catalog-path" aria-label="Localização"><a href="index.html">Início</a><span aria-hidden="true">/</span><span id="catalog-path" aria-current="page">Catálogo</span></nav>
+    <section id="produtos" aria-labelledby="products-title">
+      <div class="catalog-heading">
+        <div><h1 id="products-title" tabindex="-1">Catálogo</h1><span id="product-count" aria-live="polite"></span></div>
+        <label>Ordenar por <select data-filter="sort"><option value="relevance">Relevância</option><option value="price-asc">Menor preço</option><option value="price-desc">Maior preço</option><option value="name">Nome</option></select></label>
+      </div>
+      <div class="catalog-layout">
+        <aside class="catalog-filters" aria-label="Filtros">
+          <h2 class="catalog-filters-heading">Filtros</h2>
+          <button class="filter-disclosure" id="filter-disclosure" type="button" aria-expanded="false" aria-controls="catalog-filter-fields">
+            Filtros <svg class="icon icon-small" aria-hidden="true"><use href="#i-chevron"/></svg>
+          </button>
+          <div class="catalog-filter-fields" id="catalog-filter-fields">
+            <label>Categoria <select data-filter="category"></select></label>
+            <label id="catalog-subcategory" hidden>Subcategoria <select data-filter="subcategory"></select></label>
+            <label>Loja <select data-filter="store"></select></label>
+            <fieldset><legend>Faixa de preço</legend><div class="catalog-price"><label>Mínimo <input type="number" min="0" step=".01" data-filter="minPrice" placeholder="R$ 0"></label><label>Máximo <input type="number" min="0" step=".01" data-filter="maxPrice" placeholder="Sem limite"></label></div></fieldset>
+            <label>Cor <select data-filter="color"></select></label>
+            <label class="catalog-check"><input type="checkbox" data-filter="offersOnly"> Somente ofertas</label>
+            <button class="text-button" type="button" id="reset-filters">Limpar filtros</button>
+          </div>
+        </aside>
+        <div class="catalog-results">
+          <div id="active-filters" class="active-filters" hidden></div>
+          <div class="product-grid" id="product-grid"></div>
+          <div class="empty-state" id="empty-state" hidden><h2>Nenhum produto encontrado</h2><p>Experimente mudar a categoria, a busca ou os filtros.</p><button class="button button-dark" id="empty-reset" type="button">Limpar filtros</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="overlay-root"></div>
+  <noscript><div class="noscript-message">Ative o JavaScript para visualizar o cabeçalho, os produtos e os filtros do protótipo.</div></noscript>
+</body>
+</html>
