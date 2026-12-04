@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["76136"] = {"id":"76136","brand":"TREVISO","reference":"327559Cinza Escuro","gender":"Masculino","sizes":[{"name":"39/42","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/76136-1.webp","assets/produtos/76136-2.webp"],"description":"Kit com seis pares de meias masculina, atoalhada, nas cores: preto PA, mescla e chumbo, cano médio. Composição da peça: 54% algodão, 24% poliéster, 21% poliamida e 1% elastano. Tamanhos: 39 ao 42."};

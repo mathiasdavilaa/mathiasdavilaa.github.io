@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["69133"] = {"id":"69133","brand":"TEKA","reference":"413924Azul","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/69133-1.webp"],"description":"Toalha de rosto comfort azul escuro, praticidade é a palavra chave para a coleção Conforto. Uma toalha de 450g/m² confeccionada em algodão, traz alta absorção aliada ao conforto para toda a família, é uma toalha ideal para tornar o seu dia a dia mais prático e bonito."};

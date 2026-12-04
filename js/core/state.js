@@ -61,8 +61,8 @@
   const searchStore = params.get('loja');
   const offersOnly = params.get('ofertas') === '1';
   const favoritesOnly = params.get('favoritos') === '1';
-  if (catalog && !query && !validCategory && !offersOnly && !favoritesOnly) location.replace('/');
-  if (!catalog && (offersOnly || favoritesOnly)) location.replace('/catalogo.html' + location.search);
+  if (catalog && !query && !validCategory && !offersOnly && !favoritesOnly) location.replace('index.html');
+  if (!catalog && (offersOnly || favoritesOnly)) location.replace('catalogo.html' + location.search);
 
   app.catalog = {
     active: catalog,
@@ -74,7 +74,7 @@
       if (favorites) filters.set('favoritos', '1');
       if (subcategory) filters.set('subcategoria', subcategory);
       if (store !== 'all') filters.set('loja', store);
-      return `/catalogo.html?${filters}`;
+      return `catalogo.html?${filters}`;
     }
   };
 

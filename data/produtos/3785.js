@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["3785"] = {"id":"3785","brand":"INTENSE","reference":"271975Rosa Pink","gender":"Feminino","sizes":[{"name":"P","available":false},{"name":"G","available":true},{"name":"M","available":true},{"name":"GG","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/3785-1.webp","assets/produtos/3785-2.webp","assets/produtos/3785-3.webp"],"description":"Tanga Feminina Fio Dental Micro Sem Costura,5CM ;G-32,5CM"};

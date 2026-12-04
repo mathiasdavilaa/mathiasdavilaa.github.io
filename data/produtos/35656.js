@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["35656"] = {"id":"35656","brand":"LENÇOS PRESIDENTE","reference":"37741Sortido","gender":"Masculino","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/35656-1.webp","assets/produtos/35656-2.webp","assets/produtos/35656-3.webp","assets/produtos/35656-4.webp","assets/produtos/35656-5.webp"],"description":"Kit Lenço Masculino Algodão Sortido 3 Peças"};

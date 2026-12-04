@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["87599"] = {"id":"87599","brand":"ATLANTICA","reference":"513320Azul","gender":"Neutro","sizes":[],"installments":{"count":2,"value":32.49},"pixDiscount":5,"images":["assets/produtos/87599-1.webp","assets/produtos/87599-2.webp"],"description":"Toalhas de Banho de Algodão Penteado: maciez e absorção para o seu conforto diário. Sinta a suavidade do algodão com nossas toalhas de banho de alta gramatura ¿ 430 g/m² de puro conforto!"};

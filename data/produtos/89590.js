@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89590"] = {"id":"89590","brand":"SUL BRASIL","reference":"518549Preto","gender":"Neutro","sizes":[],"installments":{"count":2,"value":39.99},"pixDiscount":5,"images":["assets/produtos/89590-1.webp"],"description":"Jogo de cama casal em malha 3 peças, 100% algodão, conta com 120 gramas por metro quadrado, fio 30/01 penteado, lençol com elástico em todo o contorno, fronha com pala decorativo, medidas lençol 1,38x1,88x30 e 2 fronhas 50x70."};

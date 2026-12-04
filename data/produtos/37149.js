@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["37149"] = {"id":"37149","brand":"PAOLO CECCATO","reference":"273231Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/37149-1.webp","assets/produtos/37149-2.webp","assets/produtos/37149-3.webp","assets/produtos/37149-4.webp","assets/produtos/37149-5.webp"],"description":"Sombrinha estampada longa , cabo e ponteira de madeira, copo coletor. Estampas sortidas.Ref.1124"};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89469"] = {"id":"89469","brand":"ALTENBURG","reference":"518848Roxo","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/89469-1.webp"],"description":"Eleve o seu momento de cuidado pessoal com a Toalha de Rosto Toquio, projetada para oferecer maciez, conforto e alta absorção no seu dia a dia. Ideal para quem busca praticidade sem abrir mão de estilo e qualidade."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["34662"] = {"id":"34662","brand":"TRAMONTINA","reference":"291630Prata","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/34662-1.webp"],"description":"O garfo de mesa Pollywood é essencial para sua mesa posta. Construído em inox resistente, possui um design elegante e funcional, perfeito para todas as ocasiões Altura: 01,70cm Largura: 19,50cm Comprimento: 02,40cm Peso: 35g . referência: 21102/470"};

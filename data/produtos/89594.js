@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89594"] = {"id":"89594","brand":"SUL BRASIL","reference":"519489Preto","gender":"Neutro","sizes":[],"installments":{"count":2,"value":44.99},"pixDiscount":5,"images":["assets/produtos/89594-1.webp"],"description":"Conforto e maciez para o seu descanso. O jogo de cama Queen em malha oferece toque suave, elasticidade e ótimo ajuste ao colchão, ideal para o uso diário."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["82802"] = {"id":"82802","brand":"MUNDIART","reference":"491872Verde Claro","gender":"Neutro","sizes":[],"installments":{"count":10,"value":49.99},"pixDiscount":5,"images":["assets/produtos/82802-1.webp","assets/produtos/82802-2.webp","assets/produtos/82802-3.webp","assets/produtos/82802-4.webp"],"description":"Com fundo triplo compatível com fogão de indução, vitrocerâmico ou a gás, as caçarolas aquecem de forma uniforme, garantindo o cozimento perfeito. Não gruda,"};

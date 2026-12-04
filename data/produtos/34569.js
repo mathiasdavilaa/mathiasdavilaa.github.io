@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["34569"] = {"id":"34569","brand":"MOR","reference":"260612Azul Claro","gender":"Neutro","sizes":[],"installments":{"count":3,"value":39.99},"pixDiscount":5,"images":["assets/produtos/34569-1.webp","assets/produtos/34569-2.webp"],"description":"Esfregão MOP Pratica Referência 8298 Capacidade do balde 13litros, capacidade de uso 6litros. Valde (46cm) x (L) 25,5cm x (A) 21cm. Efregão ajuste 1 O 16,5cm x (A) 98cm. Esfregão ajuste 2 O 16,5cm x (A) 1,23cm"};

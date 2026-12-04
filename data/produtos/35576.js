@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["35576"] = {"id":"35576","brand":"PAOLO CECCATO","reference":"273199Preto","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/35576-1.webp","assets/produtos/35576-2.webp","assets/produtos/35576-3.webp"],"description":"Guarda chuva curto preto, com costura reforçada, cabo de plástico automático. 100% poliéster."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["34083"] = {"id":"34083","brand":"TRAMONTINA","reference":"291629Prata","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/34083-1.webp"],"description":"A faca de churrasco Pollywood é uma ferramenta indispensável para os seus churrascos. Feita para resistir a altas temperaturas, sua proteção térmica permite que seja levada à lava-louças com segurança. Possui lâmina afiada."};

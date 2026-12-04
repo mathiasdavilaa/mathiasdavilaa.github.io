@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["18797"] = {"id":"18797","brand":"CIA MAN","reference":"329973Preto","gender":"Masculino","sizes":[{"name":"G3","available":true},{"name":"G1","available":true},{"name":"G2","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/18797-1.webp","assets/produtos/18797-2.webp"],"description":"Cueca Boxer Cotton Plus Size PRETA com elástico."};

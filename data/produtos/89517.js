@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89517"] = {"id":"89517","brand":"TEKA","reference":"524487Azul Marinho","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/89517-1.webp"],"description":"O famoso formato dos pezinhos está presente na coleção de piso Pezinho com desenho localizado, em alto e baixo relevo. As peças são produzidas em felpa 100% algodão, com 500g/m2, e garantem uma experiência de conforto e maciez para seus pés. Afinal, eles também merecem seu cuidado."};

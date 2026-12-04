@@ -32,7 +32,7 @@
     document.getElementById('account-menu').innerHTML = user ? `
       <p class="dropdown-eyebrow">SUA CONTA, SUAS LOJAS</p>
       <h3>Olá, ${escape(user)}.</h3>
-      <a class="account-item" href="/carrinho.html">${icon('cart', 'icon-small')} Meu carrinho</a>
+      <a class="account-item" href="carrinho.html">${icon('cart', 'icon-small')} Meu carrinho</a>
       <button class="account-item" data-account-action="profile" type="button">${icon('user', 'icon-small')} Minha conta</button>
       <button class="account-item" data-account-action="orders" type="button">${icon('bag', 'icon-small')} Meus pedidos</button>
       <button class="account-item" data-account-action="favorites" type="button">${icon('heart', 'icon-small')} Meus favoritos</button>
@@ -150,7 +150,7 @@
       `);
       root.innerHTML = `
         <div class="header-main container">
-          <a class="brand-home" href="/" aria-label="GZT — página inicial" id="brand-home"><img id="header-logo" src="assets/logo-gzt.svg" alt="GZT Store" width="96" height="61"></a>
+          <a class="brand-home" href="index.html" aria-label="GZT — página inicial" id="brand-home"><img id="header-logo" src="assets/logo-gzt.svg" alt="GZT Store" width="96" height="61"></a>
           <form class="search" id="search-form" role="search">
             <label class="sr-only" for="search-input">O que você está procurando?</label>
             <input id="search-input" type="search" placeholder="O que você está procurando?" autocomplete="off">
@@ -166,7 +166,7 @@
             <button class="search-submit" type="submit" aria-label="Buscar produtos">${icon('search')}</button>
           </form>
           <div class="header-actions">
-            <a class="cart-trigger icon-button" id="cart-trigger" href="/carrinho.html" aria-label="Abrir carrinho, 0 itens">${icon('cart')}<span class="cart-count" id="cart-count">0</span></a>
+            <a class="cart-trigger icon-button" id="cart-trigger" href="carrinho.html" aria-label="Abrir carrinho, 0 itens">${icon('cart')}<span class="cart-count" id="cart-count">0</span></a>
             <button class="orders-trigger" id="orders-trigger" type="button"><span>Devoluções</span><strong>e pedidos</strong></button>
             <div class="account-picker"><button class="account-trigger icon-button" id="account-trigger" type="button" aria-label="Abrir menu da conta" aria-expanded="false" aria-controls="account-menu">${icon('user')}</button><div class="account-menu dropdown" id="account-menu" hidden></div></div>
           </div>

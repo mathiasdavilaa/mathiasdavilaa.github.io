@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["52568"] = {"id":"52568","brand":"CREDEAL","reference":"373637Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/52568-1.webp","assets/produtos/52568-2.webp","assets/produtos/52568-3.webp","assets/produtos/52568-4.webp","assets/produtos/52568-5.webp"],"description":"Este modelo de caderno brochura tem capa dura com a parte interna decorada, folha dupla de adesivos e folhas pautadas. Ref 274323"};

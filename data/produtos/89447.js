@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89447"] = {"id":"89447","brand":"ALTENBURG","reference":"518843Azul","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/89447-1.webp"],"description":"A Toalha de Banho Tóquio une conforto, funcionalidade e excelente custo-benefício. Produzida em algodão 100%, oferece toque suave à pele e boa capacidade de absorção. Sua gramatura de 340 g/m² garante leveza, facilitando a lavagem e a secagem rápida."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["81203"] = {"id":"81203","brand":"CREDEAL","reference":"478464Sortido","gender":"Feminino","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/81203-1.webp","assets/produtos/81203-2.webp","assets/produtos/81203-3.webp","assets/produtos/81203-4.webp","assets/produtos/81203-5.webp"],"description":"Caderno universitário capa dura 10 matérias 160 folhas. Capas sortidas."};

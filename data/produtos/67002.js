@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["67002"] = {"id":"67002","brand":"TREVISO","reference":"327558Kit Sortido 1","gender":"Masculino","sizes":[{"name":"39/42","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/67002-1.webp"],"description":"O kit de meias é uma ótima opção para quem gosta de conforto e economia na hora da compra"};

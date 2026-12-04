@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["33943"] = {"id":"33943","brand":"TRAMONTINA","reference":"292826Prata","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/33943-1.webp"],"description":"A Colher Mesa Inox Avulso Pollywood é a peça que faltava na sua mesa! Feita de inox durável, possui um design elegante e funcional, ideal para diversas ocasiões. Garante estilo e praticidade às suas refeições. referência: 21103/470"};

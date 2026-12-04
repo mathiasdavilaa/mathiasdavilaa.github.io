@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["72889"] = {"id":"72889","brand":"MUNDIART","reference":"294327Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/72889-1.webp","assets/produtos/72889-2.webp","assets/produtos/72889-3.webp","assets/produtos/72889-4.webp","assets/produtos/72889-5.webp"],"description":"Guarda-chuva automático infantil em cores sortidas. Cabo de plástico. Tamanho 25 cm / Diâmetro aberto 81cm..."};

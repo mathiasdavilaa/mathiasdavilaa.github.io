@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["49060"] = {"id":"49060","brand":"PAOLO CECCATO","reference":"358188Azul Marinho","gender":"Feminino","sizes":[{"name":"GG","available":false},{"name":"G","available":false}],"installments":null,"pixDiscount":5,"images":["assets/produtos/49060-1.webp","assets/produtos/49060-2.webp","assets/produtos/49060-3.webp","assets/produtos/49060-4.webp","assets/produtos/49060-5.webp"],"description":"Camisa Manga Longa Azul Marinho"};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["35606"] = {"id":"35606","brand":"CIA MAN","reference":"329973Azul Marinho","gender":"Masculino","sizes":[{"name":"G1","available":true},{"name":"G2","available":true},{"name":"G3","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/35606-1.webp","assets/produtos/35606-2.webp"],"description":"Cueca Boxer Cotton Plus Size Listrada"};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["56854"] = {"id":"56854","brand":"MUNDIART","reference":"390332Transparente","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/56854-1.webp","assets/produtos/56854-2.webp"],"description":"Receber amigos, familiares e convidados com elegância é uma forma maravilhosa de criar momentos memoráveis. O jogo de copo pode ser uma escolha excelente para tornar essa experiência ainda mais especial."};

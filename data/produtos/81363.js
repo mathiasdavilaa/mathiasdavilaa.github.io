@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["81363"] = {"id":"81363","brand":"CREDEAL","reference":"479739Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/81363-1.webp","assets/produtos/81363-2.webp","assets/produtos/81363-3.webp","assets/produtos/81363-4.webp","assets/produtos/81363-5.webp"],"description":"Com capa exclusiva em degradê de rosa e azul, e discos e elásticos em rosa, ele é o caderno Grêmio em uma versão feminina e suave que você sempre sonhou em ter. Ref 284599"};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89602"] = {"id":"89602","brand":"CAMESA","reference":"539880Produto Sortid","gender":"","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/89602-1.webp","assets/produtos/89602-2.webp","assets/produtos/89602-3.webp","assets/produtos/89602-4.webp","assets/produtos/89602-5.webp"],"description":"Praticidade e conforto para o dia a dia. O jogo de cama casal em microfibra é leve, macio e de fácil manutenção, ideal para quem busca ótimo custo-benefício."};

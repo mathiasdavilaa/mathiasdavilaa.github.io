@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["5028"] = {"id":"5028","brand":"DELRIO","reference":"357502Sortido","gender":"Feminino","sizes":[{"name":"GG","available":true},{"name":"M","available":true},{"name":"G","available":true}],"installments":{"count":2,"value":44.99},"pixDiscount":5,"images":["assets/produtos/5028-1.webp","assets/produtos/5028-2.webp"],"description":""};

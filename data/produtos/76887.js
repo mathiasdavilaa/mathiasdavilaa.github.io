@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["76887"] = {"id":"76887","brand":"INTENSE","reference":"433702Kit Sortido 4","gender":"Feminino","sizes":[{"name":"34 ao 39","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/76887-1.webp","assets/produtos/76887-2.webp","assets/produtos/76887-3.webp"],"description":"Ideal para acompanhar qualquer atividade, do casual ao esportivo. Renove seu estoque de meias com este conjunto versátil e cheio de charme!"};

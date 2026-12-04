@@ -14,12 +14,12 @@
         <div class="product-media">
           <span class="product-store store-icon store-icon-${product.store}" title="Loja: ${store.name}"><img src="${store.logo}" alt="Loja ${store.name}"></span>
           <button class="favorite-button icon-button" type="button" data-favorite="${product.id}" aria-pressed="${favorite}" aria-label="${favorite ? 'Remover dos' : 'Salvar nos'} favoritos: ${escape(product.name)}">${icon('heart')}</button>
-          <button class="product-image-button" data-product-detail="${product.id}" type="button" aria-label="Ver detalhes: ${escape(product.name)}"><img class="product-image" src="${product.image}" alt="${escape(product.name)}" width="400" height="416" loading="lazy"></button>
+          <a class="product-image-button" href="produto.html?id=${product.id}" aria-label="Ver detalhes: ${escape(product.name)}"><img class="product-image" src="${product.image}" alt="${escape(product.name)}" width="400" height="416" loading="lazy"></a>
           ${discount ? `<span class="discount-badge">−${discount}%</span>` : ''}
         </div>
         <div class="product-info">
           <span class="product-seller">Seleção ${store.name}</span>
-          <h3><button class="product-title" type="button" data-product-detail="${product.id}">${escape(product.name)}</button></h3>
+          <h3><a class="product-title" href="produto.html?id=${product.id}">${escape(product.name)}</a></h3>
           <div class="price-line">
             <div>${discount ? `<del class="old-price">${money(product.listPrice)}</del>` : '<span class="old-price" aria-hidden="true">&nbsp;</span>'}<strong class="product-price">${money(product.price)}</strong></div>
             ${catalog ? '' : addButton}

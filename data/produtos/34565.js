@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["34565"] = {"id":"34565","brand":"MUNDIART","reference":"296170Bege Claro","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/34565-1.webp","assets/produtos/34565-2.webp","assets/produtos/34565-3.webp"],"description":"Os prendedores de roupas em bambu é uma ótima opção para sua lavanderia, com formato anatômico e molas resistentes eles oferecem uma melhor qualidade"};

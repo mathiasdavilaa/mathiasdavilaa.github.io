@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["86274"] = {"id":"86274","brand":"MOR","reference":"521271Preto","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/86274-1.webp"],"description":"Este tipo de varal é ideal para secar itens pequenos, como meias, roupas íntimas ou roupas de bebê, em espaços limitados. É leve e fácil de mover, e pode ser pendurado em varais maiores ou até mesmo em portas. Este produto é vendido por unidade e é um produto sortido."};

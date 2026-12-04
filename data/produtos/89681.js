@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89681"] = {"id":"89681","brand":"TECELAGEM LM","reference":"528758Coral","gender":"","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/89681-1.webp","assets/produtos/89681-2.webp"],"description":"A Toalha de Banho Sky une praticidade, conforto e ótimo custo-benefício para o dia a dia. Confeccionada em tecido macio e leve, com gramatura de 340 g/m², proporciona boa absorção e secagem rápida, ideal para uso diário."};

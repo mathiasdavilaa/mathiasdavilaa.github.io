@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["48643"] = {"id":"48643","brand":"PAOLO CECCATO","reference":"358317Azul","gender":"Masculino","sizes":[{"name":"M","available":false},{"name":"G","available":false},{"name":"GG","available":false}],"installments":null,"pixDiscount":5,"images":["assets/produtos/48643-1.webp","assets/produtos/48643-2.webp","assets/produtos/48643-3.webp","assets/produtos/48643-4.webp","assets/produtos/48643-5.webp"],"description":"Camisa Manga Longa Listrada Royal"};

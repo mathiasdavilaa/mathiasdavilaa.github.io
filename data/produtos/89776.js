@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89776"] = {"id":"89776","brand":"PORTO FRANCO","reference":"514202Azul","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/89776-1.webp"],"description":"Garanta mais conforto e praticidade para o dia a dia com o Lençol Solteiro em Malha Azul. Produzido em tecido macio e flexível, ele se ajusta perfeitamente ao colchão, proporcionando noites de sono mais agradáveis."};

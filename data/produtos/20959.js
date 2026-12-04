@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["20959"] = {"id":"20959","brand":"VIA RAQUELLE","reference":"339870Rosa Claro","gender":"Feminino","sizes":[{"name":"P","available":false},{"name":"M","available":false},{"name":"G","available":false},{"name":"GG","available":false}],"installments":null,"pixDiscount":5,"images":["assets/produtos/20959-1.webp","assets/produtos/20959-2.webp","assets/produtos/20959-3.webp"],"description":"Básica feminina, gola alta, 100% acrílico. Listrada rosa/lilás"};

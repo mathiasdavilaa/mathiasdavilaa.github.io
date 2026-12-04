@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["1339"] = {"id":"1339","brand":"INTENSE","reference":"271975Preto","gender":"Feminino","sizes":[{"name":"P","available":false},{"name":"M","available":true},{"name":"G","available":true},{"name":"GG","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/1339-1.webp","assets/produtos/1339-2.webp","assets/produtos/1339-3.webp"],"description":""};

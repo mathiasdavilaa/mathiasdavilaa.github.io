@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["75695"] = {"id":"75695","brand":"TEKA","reference":"435642Rosê","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/75695-1.webp"],"description":"Para quem gosta de aliar praticidade ao conforto, a coleção Teka Dry é a opção perfeita. Confeccionada em cores diversificadas, as toalhas são ideais para compor ambientes de todos os tipos. Além disso, cada uma conta com uma barra decorativa diferenciada, que dá um toque de estilo na medida certa."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["1341"] = {"id":"1341","brand":"INTENSE","reference":"271975Bege","gender":"Feminino","sizes":[{"name":"P","available":false},{"name":"M","available":true},{"name":"G","available":true},{"name":"GG","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/1341-1.webp","assets/produtos/1341-2.webp","assets/produtos/1341-3.webp"],"description":"Tanga feminina fio sem costura cor nude."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["31526"] = {"id":"31526","brand":"PAOLO CECCATO","reference":"273194Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/31526-1.webp","assets/produtos/31526-2.webp","assets/produtos/31526-3.webp","assets/produtos/31526-4.webp","assets/produtos/31526-5.webp"],"description":"Sombrinha estampada longa, estampas sortidas, costura reforçada, cabo de plástico , automática. 100% Poliéster."};

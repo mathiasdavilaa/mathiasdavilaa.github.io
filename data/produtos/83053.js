@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["83053"] = {"id":"83053","brand":"TRIS","reference":"420620Rosa","gender":"Feminino","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/83053-1.webp","assets/produtos/83053-2.webp"],"description":"A maleta é perfeita para a criançada soltar a imaginação e se divertir! Essa maleta artística é pura magia e traz todo o encanto da Barbie, com 42 peças incríveis para colorir e desenhar! É diversão garantida e a criançada vai adorar!"};

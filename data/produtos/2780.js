@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["2780"] = {"id":"2780","brand":"PAOLO CECCATO","reference":"183252Preto","gender":"Masculino","sizes":[{"name":"P","available":true},{"name":"M","available":true},{"name":"G","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/2780-1.webp","assets/produtos/2780-2.webp","assets/produtos/2780-3.webp"],"description":"Cinto de Couro Masculino com Fivela, possui tira larga, de cor preto."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["47189"] = {"id":"47189","brand":"INTENSE YOUNG","reference":"349109Mescla","gender":"Feminino","sizes":[{"name":"M","available":false},{"name":"G","available":false},{"name":"GG","available":false}],"installments":null,"pixDiscount":5,"images":["assets/produtos/47189-1.webp","assets/produtos/47189-2.webp"],"description":"Moletom feminino cropped, com capuz, com cordao e silk frontal. Punho nas mangas."};

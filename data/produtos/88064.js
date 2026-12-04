@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["88064"] = {"id":"88064","brand":"RICCA","reference":"530333Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/88064-1.webp"],"description":"Os Elásticos Ricca são ótimos para prender pequenas mechas de cabelo. Super coloridos, podem deixar seu penteado ainda mais divertido. Cores sortidas. Kit com 100 unidades."};

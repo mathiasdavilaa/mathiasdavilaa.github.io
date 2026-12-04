@@ -96,7 +96,7 @@
         <h2 id="modal-title">Olá, ${escape(user)}.</h2>
         <p class="modal-description">Seu perfil está salvo neste navegador.</p>
         <div class="account-profile">
-          <a class="text-button" href="/carrinho.html">Meu carrinho (${app.utils.cartCount()})</a>
+          <a class="text-button" href="carrinho.html">Meu carrinho (${app.utils.cartCount()})</a>
           <a class="text-button" href="${app.catalog.url({ favorites: true })}">Meus favoritos (${favorites.length})</a>
         </div>
       `);

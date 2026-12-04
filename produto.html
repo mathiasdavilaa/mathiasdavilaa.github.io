@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ce171e">
+  <meta name="description" content="Protótipo local do catálogo unificado GZT, Grazziotin e Tottal. Moda e casa em um só lugar.">
+  <title>Produto | GZT Store</title>
+  <link rel="icon" href="assets/logo-gzt-small.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/pages/product.css">
+  <script src="js/data/stores.js" defer></script>
+  <script src="js/data/products.js" defer></script>
+  <script src="js/core/state.js" defer></script>
+  <script src="js/components/icons.js" defer></script>
+  <script src="js/components/feedback.js" defer></script>
+  <script src="js/components/header.js" defer></script>
+  <script src="js/components/footer.js" defer></script>
+  <script src="js/components/product-card.js" defer></script>
+  <script src="js/components/cart.js" defer></script>
+  <script src="js/pages/product.js" defer></script>
+</head>
+<body data-page="product">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="conteudo" class="container product-page">
+    <nav class="product-path" aria-label="Localização" id="product-path"><a href="index.html">Início</a></nav>
+    <div id="product-root"></div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <div id="overlay-root"></div>
+  <noscript><div class="noscript-message">Ative o JavaScript para visualizar os detalhes do produto.</div></noscript>
+</body>
+</html>

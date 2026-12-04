@@ -14,7 +14,7 @@
     document.getElementById('cart-summary').hidden = entries.length === 0;
     if (!entries.length) {
       document.getElementById('cart-items').innerHTML = `
-        <div class="cart-empty">${icon('cart')}<h2>Seu carrinho está vazio</h2><a class="button button-dark" href="/">Explorar produtos</a></div>
+        <div class="cart-empty">${icon('cart')}<h2>Seu carrinho está vazio</h2><a class="button button-dark" href="index.html">Explorar produtos</a></div>
       `;
       return;
     }
@@ -37,7 +37,7 @@
 
   app.cart = {
     open() {
-      location.assign('/carrinho.html');
+      location.assign('carrinho.html');
     }
   };
 

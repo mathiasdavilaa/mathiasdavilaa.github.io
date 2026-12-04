@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["75574"] = {"id":"75574","brand":"INTENSE","reference":"433394Kit Sortido 4","gender":"Feminino","sizes":[{"name":"34 ao 39","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/75574-1.webp","assets/produtos/75574-2.webp"],"description":"O kit de meias é uma ótima opção para quem gosta de conforto e economia na hora da compra"};

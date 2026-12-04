@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["49020"] = {"id":"49020","brand":"PAOLO CECCATO","reference":"358316Azul","gender":"","sizes":[{"name":"M","available":false},{"name":"GG","available":false},{"name":"G","available":false}],"installments":null,"pixDiscount":5,"images":["assets/produtos/49020-1.webp","assets/produtos/49020-2.webp","assets/produtos/49020-3.webp","assets/produtos/49020-4.webp","assets/produtos/49020-5.webp"],"description":"Camisa Manga Longa Listrada"};

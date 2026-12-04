@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["67086"] = {"id":"67086","brand":"TREVISO","reference":"327558Kit Sortido 2","gender":"Masculino","sizes":[{"name":"39/42","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/67086-1.webp"],"description":"Kit 3 meias masculinas cano curto ideal para você que gosta de conforto para seus pés."};

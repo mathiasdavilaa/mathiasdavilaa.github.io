@@ -5,7 +5,7 @@
     init() {
       document.getElementById('site-footer').innerHTML = `
         <div class="container footer-main">
-          <a href="/" class="footer-logo" aria-label="GZT — página inicial"><img src="assets/logo-gzt.svg" alt="GZT Store" width="65" height="42"></a>
+          <a href="index.html" class="footer-logo" aria-label="GZT — página inicial"><img src="assets/logo-gzt.svg" alt="GZT Store" width="65" height="42"></a>
           <p>Suas lojas favoritas, em um só lugar.<br><span>Uma proposta para o novo catálogo do Grupo Grazziotin.</span></p>
           <a href="#conteudo" class="text-button">Voltar ao topo ↑</a>
         </div>

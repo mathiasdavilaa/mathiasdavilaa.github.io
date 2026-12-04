@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["81202"] = {"id":"81202","brand":"CREDEAL","reference":"478463Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/81202-1.webp","assets/produtos/81202-2.webp","assets/produtos/81202-3.webp","assets/produtos/81202-4.webp","assets/produtos/81202-5.webp"],"description":"Caderno universitário capa dura 10 matérias 160 folhas. Tamanho 200mmX275mm. Produto sortido."};

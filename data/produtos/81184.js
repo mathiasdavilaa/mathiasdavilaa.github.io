@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["81184"] = {"id":"81184","brand":"CREDEAL","reference":"478438Sortido","gender":"Masculino","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/81184-1.webp","assets/produtos/81184-2.webp","assets/produtos/81184-3.webp","assets/produtos/81184-4.webp","assets/produtos/81184-5.webp"],"description":"Caderno capa dura 1 matéria 80 folhas, capas sortidas. Tamanho 200X275mm. Produto sortido."};

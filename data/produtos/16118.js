@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["16118"] = {"id":"16118","brand":"INTENSE","reference":"345010Rosê","gender":"Feminino","sizes":[{"name":"GG","available":true},{"name":"G","available":true},{"name":"M","available":true}],"installments":null,"pixDiscount":5,"images":["assets/produtos/16118-1.webp"],"description":"Sutiã Feminino Poliamida Liso Com Bojo e base reforçada, fechamento com presilha tripla, regulador da alça em metal.teral: M-9,5CM ;G-10,5CM ;GG-11,5CM"};

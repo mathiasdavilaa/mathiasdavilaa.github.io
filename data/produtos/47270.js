@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["47270"] = {"id":"47270","brand":"VIA RAQUELLE","reference":"339618Preto","gender":"Feminino","sizes":[{"name":"M","available":false},{"name":"G","available":false},{"name":"GG","available":false}],"installments":null,"pixDiscount":5,"images":["assets/produtos/47270-1.webp","assets/produtos/47270-2.webp","assets/produtos/47270-3.webp"],"description":"Básica feminina gola V e manga longa, listrada preta e terroso."};

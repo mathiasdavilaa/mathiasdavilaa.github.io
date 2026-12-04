@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["75958"] = {"id":"75958","brand":"MUNDIART","reference":"273197Sortido","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/75958-1.webp"],"description":"Sombrinha estampada pequena em estampas sortidas, costura reforçada, manual, ideal para carregar na bolsa.100% poliéster."};

@@ -1,0 +1,2 @@
+window.GZT_PRODUCT_DETAILS = window.GZT_PRODUCT_DETAILS || {};
+window.GZT_PRODUCT_DETAILS["89249"] = {"id":"89249","brand":"HEDRONS","reference":"538483Branca","gender":"Neutro","sizes":[],"installments":null,"pixDiscount":5,"images":["assets/produtos/89249-1.webp","assets/produtos/89249-2.webp","assets/produtos/89249-3.webp"],"description":"Travesseiro ideal para quem dorme de lado, possui gramatura de 680g/m², para noites tranquilas de sono."};
